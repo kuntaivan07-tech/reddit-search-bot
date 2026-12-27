@@ -1,5 +1,7 @@
 # Reddit Search Bot (Telegram)
 
+[![CI](https://github.com/kuntaivan07-tech/reddit-search-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/kuntaivan07-tech/reddit-search-bot/actions/workflows/ci.yml)
+
 > **English overview:** Lightweight asynchronous Python (`aiogram 3`, `curl_cffi`, SQLite WAL) Telegram bot for searching Reddit across custom subreddit lists without requiring Reddit API credentials. Features interactive inline pagination, sorting/timeframe filters, search history, chat auto-cleanup (keeps only the latest query + response), Linux `systemd` deployment instructions, and offline unit tests (`python test_logic.py`).
 >
 > *Повна документація українською нижче.*
